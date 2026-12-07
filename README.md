@@ -9,7 +9,8 @@ The development of this project was inspired by and/or based on external educati
 ### Author and learning resources
 
 - **Author:** Gurpreet S. Matharoo
-- **Tutorial**: [Make Your Own Arcade Space Shooter](https://gamemaker.io/en/tutorials/make-arcade-space-shooter)
+- **Tutorial 1**: [Make Your Own Arcade Space Shooter](https://gamemaker.io/en/tutorials/make-arcade-space-shooter)
+- **Tutorial 2**: [A New Frontier: How To Mod Space Rocks](https://gamemaker.io/en/tutorials/space-rocks-mods)
 
 ## License and Attribution
 
