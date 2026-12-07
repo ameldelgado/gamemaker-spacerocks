@@ -12,6 +12,8 @@ if (keyboard_check(vk_right)) {
 
 if (device_mouse_check_button_pressed(0, mb_left)) {
     instance_create_layer(x, y, "Instances", obj_bullet);
+    
+    audio_play_sound(snd_shoot, 0, false, 1, 0, random_range(0.8, 1.2));
 }
 
 move_wrap(true, true, 0);
